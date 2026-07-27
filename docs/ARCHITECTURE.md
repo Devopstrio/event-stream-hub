@@ -13,7 +13,7 @@ flowchart TD
     Filter --> IsBatchValid{Is Stream Batch Valid?}
     IsBatchValid -- Batch Invalid --> Drop[Drop Corrupted Payload]
     IsBatchValid -- Batch Valid --> Exporter[Multi-Sink Exporter Engine]
-    Exporter -->|3. Export Records| Sink[Target Sinks (AWS S3 / Kafka / Elastic)]
+    Exporter -->|3. Export Records| Sink["Target Sinks (AWS S3 / Kafka / Elastic)"]
 ```
 
 ## Core Engine Packages
