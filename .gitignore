@@ -1,0 +1,15 @@
+# Compiled Go binaries
+stream-hub
+*.exe
+*.dll
+*.so
+bin/
+
+# Test logs
+*.out
+*.log
+
+# OS & IDE files
+.DS_Store
+.idea/
+.vscode/
